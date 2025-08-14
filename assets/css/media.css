@@ -1,0 +1,103 @@
+@media (max-width: 991.98px) {
+
+  .top-header .contact-info,
+  .top-header .social-icons {
+    justify-content: center;
+    margin-bottom: 10px;
+  }
+
+  .about-card {
+    position: relative !important;
+    top: 0;
+    right: 0;
+    text-align: center;
+    margin: 10px;
+    max-width: 100%;
+  }
+
+  .intordartion {
+    margin: 50px 0 !important;
+
+  }
+}
+
+
+@media (max-width: 768px) {
+
+  .my-next,
+  .my-prev {
+
+    top: auto;
+    bottom: 10px;
+    transform: none;
+    font-size: 1.5rem;
+  }
+
+  .my-next {
+    right: 10px !important;
+  }
+
+  .my-prev {
+    left: 10px !important;
+  }
+
+  .intordartion {
+    margin: 30px 0 !important;
+
+  }
+}
+
+@media (max-width: 480px) {
+  .info-card {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 10px;
+    padding: 12px;
+  }
+
+  .divider {
+    display: none;
+  }
+
+  .left-badge {
+    min-width: unset;
+    width: 100%;
+  }
+
+  .info-list .d-flex {
+    justify-content: center;
+  }
+
+  .info-list .row {
+    justify-content: center;
+  }
+}
+
+
+@media (min-width: 576px) {
+  .text-center-sm {
+    text-align: left;
+  }
+}
+
+@media (max-width: 576px) {
+  .nav-tabs {
+    flex-direction: column;
+    border: none;
+  }
+
+  .nav-tabs .nav-item {
+    width: 100%;
+  }
+
+  .nav-tabs .nav-link {
+    border: 1px solid var(--head-text-color);
+    border-radius: 5px;
+    margin-bottom: 5px;
+    border-right: 1px solid var(--head-text-color);
+  }
+
+  .nav-tabs .nav-link:last-child {
+    margin-bottom: 0;
+  }
+}
